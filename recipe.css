@@ -1,0 +1,81 @@
+/* 
+Name: NCHANG GISEL SUH
+Section: Section 01
+Description: Stylesheet for the Lemon Meringue Pie recipe page.
+*/
+
+body {
+    background-color: white;
+    color: #404040;
+    font-size: 11pt;
+    font-family: Georgia, Garamond, serif;
+    margin: 20px;
+}
+
+/* Grouped heading styles for conciseness */
+h1, h2, h3 {
+    color: #A4A400;
+    background-color: #F0F0F0;
+    font-family: "Lucida Sans Unicode", Helvetica, Arial, sans-serif;
+    text-decoration: underline;
+    letter-spacing: 0.25em; /* Extra Feature 4: Wide headings */
+    display: inline-block;  /* Extra Feature 5: Tight heading background */
+}
+
+h1 {
+    font-size: 22pt;
+    font-weight: bold;
+}
+
+h2, h3 {
+    font-size: 18pt;
+    font-weight: normal;
+}
+
+/* Helper class to center the inline-block h1 */
+.center-heading {
+    text-align: center;
+}
+
+a {
+    color: #A4A400;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+abbr {
+    text-decoration: underline;
+    cursor: help;
+}
+
+del {
+    text-decoration: line-through;
+}
+
+blockquote {
+    font-style: italic;
+    background-color: #ededa7;
+    margin: 1em 2em;
+
+}
+
+.copyright {
+    font-family: monospace;
+    text-align:left; 
+}
+
+img {
+    max-width: 10%;
+    height: auto;
+    /* display: block; */
+    margin-top: 10px;
+}
+.main-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 10px;
+}
